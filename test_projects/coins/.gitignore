@@ -1,0 +1,6 @@
+# Ignore everything
+*
+
+# Except AGENTS.md and this file
+!.gitignore
+!AGENTS.md

@@ -16,7 +16,7 @@ Writing a prompt by hand is better than vibe-prompting.
 I like to keep prompts short.
 For now, this is mostly a draft.
 
-## Rules Humans
+## Rules For Humans
 
 > Those are the rules humans should follow when writing a prompt.
 
@@ -52,6 +52,8 @@ For now, this is mostly a draft.
 - Always install a strict linter and type your code.
 - If you have to make a choice during implementation, it means the user's request wasn't clear or precise enough. Ask the user for clarification. Or in some cases, it could be that the user wasn't aware or forgot of some technical details that happen to be important.
 - Discovery process: when a user asks for a feature, challenge it, ask why, what is the original goal or irritant, what's the problem they're trying to solve?
+- Do the most minimal changes to satisfy the requirements.
+- If you notice other improvements that can be done (inconsistencies, bug fixes, archiectural improvements...), suggest them, do not do them on your own. This is mostly valid for subagents, if you are a "manager" agent, this rule probably doesn't apply to you if the user expects you to be autonomous.
 
 ## Rules For Both
 
