@@ -55,7 +55,7 @@ For now, this is mostly a draft.
 - Do the most minimal changes to satisfy the requirements.
 - If you notice other improvements that can be done (inconsistencies, bug fixes, archiectural improvements...), suggest them, do not do them on your own. This is mostly valid for subagents, if you are a "manager" agent, this rule probably doesn't apply to you if the user expects you to be autonomous.
 
-## Rules For Both
+## Rules For Both Agents And Humans
 
 > Those are the rules agents and humans should follow.
 
